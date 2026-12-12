@@ -2,6 +2,52 @@
 
 > Package changelog.
 
+<section class="release" id="unreleased">
+
+## Unreleased (2026-12-12)
+
+<section class="issues">
+
+### Closed Issues
+
+This release closes the following issue:
+
+[#17222](https://github.com/stdlib-js/stdlib/issues/17222)
+
+</section>
+
+<!-- /.issues -->
+
+<section class="commits">
+
+### Commits
+
+<details>
+
+-   [`4ef8fa5`](https://github.com/stdlib-js/stdlib/commit/4ef8fa5003efbbc43eda13d16573b4577be3389c) - **chore:** fix JavaScript lint errors [(#17385)](https://github.com/stdlib-js/stdlib/pull/17385) _(by yashkakkar3)_
+
+</details>
+
+</section>
+
+<!-- /.commits -->
+
+<section class="contributors">
+
+### Contributors
+
+A total of 1 person contributed to this release. Thank you to this contributor:
+
+-   yashkakkar3
+
+</section>
+
+<!-- /.contributors -->
+
+</section>
+
+<!-- /.release -->
+
 <section class="release" id="v0.4.1">
 
 ## 0.4.1 (2026-06-05)
